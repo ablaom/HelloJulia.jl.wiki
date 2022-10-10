@@ -3,7 +3,7 @@
 Julia compiles code the first time it is used. To avoid these initial compilation delays, the setup below carries out precompilation
 tailored to the workshop content. It is not part of a standard Julia workflow and beginners do not need to understand it. 
 
-- [Install a correct version of the Julia compiler](https://github.com/ablaom/HelloJulia.jl/blob/dev/FIRST_STEPS.md).
+- [Install a correct version of the Julia compiler](https://github.com/ablaom/HelloJulia.jl/blob/julia-1-7/FIRST_STEPS.md).
 
 - **In a new Julia session** type the following at the `julia>` prompt:
 
