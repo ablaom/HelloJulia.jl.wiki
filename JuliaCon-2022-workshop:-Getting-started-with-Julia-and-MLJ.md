@@ -11,7 +11,7 @@ tailored to the workshop content. It is not part of a standard Julia workflow an
 ENV["JULIA_PKG_PRECOMPILE_AUTO"]=0
 using Pkg
 Pkg.activate(temp=true)
-Pkg.develop(url="https://github.com/ablaom/HelloJulia.jl")
+Pkg.develop(url="https://github.com/ablaom/HelloJulia.jl/tree/julia-1-7")
 Pkg.activate(joinpath(Pkg.devdir(), "HelloJulia"))
 Pkg.instantiate()
 ENV["JULIA_PKG_PRECOMPILE_AUTO"]=1
