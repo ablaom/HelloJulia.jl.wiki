@@ -10,7 +10,7 @@ It takes some time to download and compile all the code we will need for these w
 ENV["JULIA_PKG_PRECOMPILE_AUTO"]=0
 using Pkg
 Pkg.activate(temp=true)
-Pkg.develop(url="https://github.com/ablaom/HelloJulia.jl/#julia-1-7")
+Pkg.develop(url="https://github.com/ablaom/HelloJulia.jl/#dev")
 Pkg.activate(joinpath(Pkg.devdir(), "HelloJulia"))
 Pkg.instantiate()
 ENV["JULIA_PKG_PRECOMPILE_AUTO"]=1
