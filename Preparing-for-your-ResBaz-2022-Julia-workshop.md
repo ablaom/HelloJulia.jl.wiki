@@ -19,7 +19,7 @@ using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames
 
 ```
 
-This takes about 12 minutes on a 2018 MacBook Pro. You're done when the `julia>` prompt returns.
+This takes about 15 minutes on a 2018 MacBook Pro. You're done when the `julia>` prompt returns.
 
 - Quit Julia with `control-D` or by entering `exit()`.
 
@@ -33,6 +33,6 @@ using HelloJulia
 pluto_now()
 ```
 
-This should launch a window in your browser with "Pluto" at the top. It will take about 3 or 4 minutes to load the first notebook you select, but after that loading should be quicker. 
+This should launch a window in your browser with "Pluto" at the top. 
 
-You can kill the process by returning to the Julia window where you entered the above commands and entering `control-C` 6 or more times. 
+You can kill the process by returning to the Julia window where you entered the above commands and entering `control-C` 6 or more times, until the `julia>` prompt returns. 
