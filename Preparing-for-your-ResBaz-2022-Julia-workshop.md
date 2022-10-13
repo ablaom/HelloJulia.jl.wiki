@@ -19,7 +19,7 @@ using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames
 
 ```
 
-This takes about 12 minutes on a 2018 MacBook Pro. You're done when the `julia> prompt returns.
+This takes about 12 minutes on a 2018 MacBook Pro. You're done when the `julia>` prompt returns.
 
 - Quit Julia with `control-D` or by entering `exit()`.
 
