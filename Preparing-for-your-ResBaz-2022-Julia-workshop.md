@@ -7,15 +7,13 @@ It takes some time to download and compile all the code we will need for these w
 - **In a new Julia session** type the following at the `julia>` prompt:
 
 ```julia
-ENV["JULIA_PKG_PRECOMPILE_AUTO"]=0
 using Pkg
 Pkg.activate(temp=true)
 Pkg.develop(url="https://github.com/ablaom/HelloJulia.jl/#dev")
 Pkg.activate(joinpath(Pkg.devdir(), "HelloJulia"))
 Pkg.instantiate()
-ENV["JULIA_PKG_PRECOMPILE_AUTO"]=1
 
-using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames
+using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames  # to test the installation
 
 ```
 
@@ -33,6 +31,6 @@ using HelloJulia
 pluto_now()
 ```
 
-This should launch a window in your browser with "Pluto" at the top. 
+This should launch a window in your browser with "Pluto" at the top. Tutorials 1 and 2 will be covered in "Getting started with the Julia programming language" and Tutorial 3 in "Introduction to using Julia for machine learning".
 
 You can kill the process by returning to the Julia window where you entered the above commands and entering `control-C` 6 or more times, until the `julia>` prompt returns. 
