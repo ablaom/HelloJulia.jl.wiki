@@ -18,6 +18,9 @@ ENV["JULIA_PKG_PRECOMPILE_AUTO"]=1
 using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames
 
 ```
+
+This takes about 12 minutes on a 2018 MacBook Pro. You're done when the `julia> prompt returns.
+
 - Quit Julia with `control-D` or by entering `exit()`.
 
 # For the adventurous
@@ -30,6 +33,6 @@ using HelloJulia
 pluto()
 ```
 
-This should launch a window in your browser with "Pluto" at the top. It will take some moments for each notebook to execute the code it contains, which it will do automatically. 
+This should launch a window in your browser with "Pluto" at the top. It will take about 3 or 4 minutes to load the first notebook you select, but after that loading should be quicker. 
 
 You can kill the process by returning to the Julia window where you entered the above commands and entering `control-C` 6 or more times. 
