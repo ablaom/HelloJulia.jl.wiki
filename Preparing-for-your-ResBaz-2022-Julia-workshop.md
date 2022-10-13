@@ -18,7 +18,7 @@ ENV["JULIA_PKG_PRECOMPILE_AUTO"]=1
 using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames
 
 ```
-- Quit Julia with `control-D`.
+- Quit Julia with `control-D` or by entering `exit()`.
 
 # For the adventurous
 
