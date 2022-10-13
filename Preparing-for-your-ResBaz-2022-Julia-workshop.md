@@ -30,7 +30,7 @@ If you have time before the workshops to explore, you can try launching some int
 ```julia
 using Pkg; Pkg.activate(joinpath(Pkg.devdir(), "HelloJulia"))
 using HelloJulia
-pluto()
+pluto_now()
 ```
 
 This should launch a window in your browser with "Pluto" at the top. It will take about 3 or 4 minutes to load the first notebook you select, but after that loading should be quicker. 
