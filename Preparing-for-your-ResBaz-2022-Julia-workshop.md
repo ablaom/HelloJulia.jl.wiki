@@ -1,6 +1,6 @@
 # Installation of workshop resources
 
-- [Install a correct version of the Julia compiler](https://github.com/ablaom/HelloJulia.jl/dev/FIRST_STEPS.md).
+- [Install a correct version of the Julia compiler](https://github.com/ablaom/HelloJulia.jl/blob/dev/FIRST_STEPS.md).
 
 It takes some time to download and compile all the code we will need for these workshops. To reduce delays during the workshop, please follow these instructions before hand. (This will force precompilation of some of the specific libraries we will be using.) You can safely ignore any warnings you see. 
 
