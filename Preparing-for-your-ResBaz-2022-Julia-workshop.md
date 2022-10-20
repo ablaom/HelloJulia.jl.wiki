@@ -16,6 +16,8 @@ Pkg.activate(temp=true)
 Pkg.develop(url="https://github.com/ablaom/HelloJulia.jl/#dev")
 Pkg.activate(joinpath(Pkg.devdir(), "HelloJulia"))
 Pkg.instantiate()
+Pkg.build("Conda")
+Pkg.build("Julia")
 
 using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames  # to test the installation
 
