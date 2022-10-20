@@ -36,4 +36,4 @@ pluto_now()
 
 This should launch a window in your browser with "Pluto" at the top. Tutorials 1 and 2 will be covered in "Getting started with the Julia programming language" and Tutorial 3 in "Introduction to using Julia for machine learning".
 
-You can kill the process by returning to the Julia window where you entered the above commands and entering `control-C` 6 or more times, until the `julia>` prompt returns. 
+You can kill the process by returning to the Julia window where you entered the above commands and pressing `control-C` five or so times, until the `julia>` prompt returns. Then exit Julia by pressing `control-C`.  
