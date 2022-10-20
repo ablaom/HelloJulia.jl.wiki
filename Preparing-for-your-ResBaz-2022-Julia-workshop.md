@@ -2,9 +2,13 @@
 
 It takes some time to download and compile all the code we will need for these workshops. To reduce delays during the workshop, please follow these instructions before hand. (This will force precompilation of some of the specific libraries we will be using.)
 
-1. [Install a correct version of the Julia compiler](https://github.com/ablaom/HelloJulia.jl/blob/dev/FIRST_STEPS.md).  You can safely ignore any warnings you see. 
+## Step 1
+ 
+[Install a correct version of the Julia compiler](https://github.com/ablaom/HelloJulia.jl/blob/dev/FIRST_STEPS.md).
 
-2. **In a new Julia session** type the following at the `julia>` prompt:
+## Step 2
+
+**In a new Julia session** type the following at the `julia>` prompt:
 
 ```julia
 using Pkg
@@ -22,7 +26,11 @@ This takes about 15 minutes on a 2018 MacBook Pro. You're done when the `julia>`
 
 ![](https://github.com/ablaom/HelloJulia.jl/blob/dev/assets/installation_finished.png?raw=true)
 
-3. Quit Julia with `control-D` (press `control` and `D` on your keyboard simultaneously) or by entering `exit()` and pressing `return`.
+## Step 3
+
+Quit Julia with `control-D` (press `control` and `D` on your keyboard simultaneously) or by entering `exit()` and pressing `return`.
+
+Congratulations! You are done with the installation.
 
 # For the adventurous
 
