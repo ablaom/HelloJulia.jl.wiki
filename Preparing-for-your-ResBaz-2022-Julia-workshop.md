@@ -18,7 +18,9 @@ using HelloJulia, MLJ, CairoMakie, Pluto, BetaML, DataFrames  # to test the inst
 ```
 You can either type these line-by-line, pressing `return` (or `enter`) after each line, or copy and paste the block, **ensuring you press `return` one last time** after pasting, to ensure the last line is also executed. 
 
-This takes about 15 minutes on a 2018 MacBook Pro. You're done when the `julia>` prompt returns.
+This takes about 15 minutes on a 2018 MacBook Pro. You're done when the `julia>` prompt returns. You should see something approximately like this:
+
+![](https://github.com/ablaom/HelloJulia.jl/blob/dev/assets/installation_finished.png?raw=true)
 
 3. Quit Julia with `control-D` (press `control` and `D` on your keyboard simultaneously) or by entering `exit()` and pressing `return`.
 
