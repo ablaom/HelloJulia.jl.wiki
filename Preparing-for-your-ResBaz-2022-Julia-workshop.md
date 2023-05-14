@@ -1,6 +1,6 @@
 # Installation of workshop resources
 
-It takes some time to download and compile all the code we will need for these workshops. To reduce delays during the workshop, please follow these instructions before hand. (This will force precompilation of some of the specific libraries we will be using.)
+It takes some time to download and compile all the code we will need for these workshops. To reduce delays during the workshop, please follow these instructions beforehand. (This will force precompilation of some of the specific libraries we will be using.)
 
 ## Step 1
  
